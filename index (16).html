@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESULTADO LOTTO TRIVO ÁGUIA OFICIAL</title>
+  <link rel="icon" type="image/webp" href="aguia.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <img src="aguia.webp" alt="Águia" class="logo">
+        <div>
+          <h1>LOTTO TRIVO</h1>
+          <small>ÁGUIA OFICIAL</small>
+        </div>
+      </div>
+      <button id="jogar" class="btn">JOGAR</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="sec-head">
+        <h2>Resultados de Hoje</h2>
+        <span class="live">AO VIVO</span>
+      </div>
+      <div class="results-grid" id="results-grid">
+        <!-- Preenchido via JS -->
+      </div>
+      <p class="source">Dados em tempo real via <a href="https://www.lottotrivo.net/" target="_blank">LottoTrivo</a></p>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>Consultar Data</h2>
+      </div>
+      <div class="card">
+        <div class="filter">
+          <input type="date" id="date" />
+          <button id="load" class="btn-outline">Ver</button>
+        </div>
+        <div id="date-box" class="date-box">Escolha uma data para ver os resultados da Lotto Trivo.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>Palpites</h2>
+      </div>
+      <div class="card">
+        <div class="palpite">
+          <div class="meta"><span>Próximo</span><strong id="slot">--:--</strong></div>
+          <div class="num" id="num">----</div>
+          <div class="info" id="info">—</div>
+        </div>
+        <div id="bingo" class="bingo hidden"></div>
+        <div id="hist" class="hist"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="overlay"></div>
+    <div class="modal-box">
+      <button id="close" class="close">×</button>
+      <iframe src="https://app.aguiaoficial.vip/pr/XvrHVdt2"></iframe>
+    </div>
+  </div>
+
+  <footer>
+    <p>RESULTADO LOTTO TRIVO ÁGUIA OFICIAL</p>
+    <p class="tiny">Resultados informativos.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
